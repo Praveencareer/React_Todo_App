@@ -1,16 +1,62 @@
-# React + Vite
+# 📝 My Todo Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Todo Application built using **React.js** that allows users to manage their daily tasks efficiently. Users can add new todos, edit existing tasks, delete tasks, and track their completion status.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Add Todo:** Add new tasks with a name and description.
+- **Edit Todo:** Edit the name and description of existing tasks.
+- **Delete Todo:** Remove unwanted tasks from the list.
+- **Update Status:** Change the task status between Completed and Not Completed.
+- **Filter Todos:** Filter tasks based on their status:
+  - All
+  - Completed
+  - Not Completed
+- **Dynamic Styling:** Different background colors for completed and not-completed tasks.
+- **Responsive Design:** Optimized layout for desktop, tablet, and mobile devices.
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- React Hooks (`useState`)
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+src/
+│
+├── components/
+│   ├── Header.jsx
+│   ├── Main.jsx
+│   └── TodoCard.jsx
+│
+├── App.jsx
+├── App.css
+└── main.jsx
+```
+## 📖 What I Learned
+
+Through this project, I practiced:
+
+- Creating reusable React components.
+- Managing application data using the `useState` Hook.
+- Passing data between components using props.
+- Handling events using `onClick` and `onChange`.
+- Using JavaScript array methods such as `map()` and `filter()`.
+- Implementing conditional rendering.
+- Using ternary operators for dynamic CSS classes.
+- Building responsive layouts using CSS Media Queries.
+
+## 🎯 Project Objective
+
+The main objective of this project is to understand React fundamentals and implement CRUD (Create, Read, Update, Delete) operations while building a responsive and interactive Todo Application.
+
+## 👨‍💻 Author
+
+**Praveen**
+
+www.linkedin.com/in/praveen-pb
+..........
